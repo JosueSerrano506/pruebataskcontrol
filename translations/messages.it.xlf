@@ -1966,6 +1966,26 @@
         <source>Code</source>
         <target state="final">Codice</target>
       </trans-unit>
+      <trans-unit id="xZzzKxM" resname="orientation" xml:space="preserve" approved="yes">
+        <source>Orientation</source>
+        <target state="final">Orientamento</target>
+      </trans-unit>
+      <trans-unit id="UcWoKWo" resname="portrait" xml:space="preserve" approved="yes">
+        <source>Portrait</source>
+        <target state="final">Verticale</target>
+      </trans-unit>
+      <trans-unit id="rLlV34K" resname="landscape" xml:space="preserve" approved="yes">
+        <source>Landscape</source>
+        <target state="final">Orizzontale</target>
+      </trans-unit>
+      <trans-unit id="UZUFKZg" resname="remaining_budget" xml:space="preserve" approved="yes">
+        <source>remaining_budget</source>
+        <target state="final">Budget rimanente</target>
+      </trans-unit>
+      <trans-unit id="eV6j76Q" resname="font" xml:space="preserve" approved="yes">
+        <source>font</source>
+        <target state="final">Font</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

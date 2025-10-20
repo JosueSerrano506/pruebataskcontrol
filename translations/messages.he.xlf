@@ -1954,6 +1954,38 @@
         <source>sending_company</source>
         <target state="final">משלח חשבוניות</target>
       </trans-unit>
+      <trans-unit id="Uzll0ps" resname="Customer portal" xml:space="preserve" approved="yes">
+        <source>Customer portal</source>
+        <target state="final">שער הלקוחות</target>
+      </trans-unit>
+      <trans-unit id="cDOQMYv" resname="Beta" xml:space="preserve" approved="yes">
+        <source>Beta</source>
+        <target state="final">הפעלת תצוגה מקדימה של יכולת שעדיין בפיתוח.</target>
+      </trans-unit>
+      <trans-unit id="NA9GMDP" resname="Code" xml:space="preserve" approved="yes">
+        <source>Code</source>
+        <target state="final">קוד</target>
+      </trans-unit>
+      <trans-unit id="xZzzKxM" resname="orientation" xml:space="preserve" approved="yes">
+        <source>Orientation</source>
+        <target state="final">כיוון</target>
+      </trans-unit>
+      <trans-unit id="UcWoKWo" resname="portrait" xml:space="preserve" approved="yes">
+        <source>Portrait</source>
+        <target state="final">לאורך</target>
+      </trans-unit>
+      <trans-unit id="rLlV34K" resname="landscape" xml:space="preserve" approved="yes">
+        <source>Landscape</source>
+        <target state="final">לרוחב</target>
+      </trans-unit>
+      <trans-unit id="UZUFKZg" resname="remaining_budget" xml:space="preserve" approved="yes">
+        <source>remaining_budget</source>
+        <target state="final">תקציב שנותר</target>
+      </trans-unit>
+      <trans-unit id="eV6j76Q" resname="font" xml:space="preserve" approved="yes">
+        <source>font</source>
+        <target state="final">גופן</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
